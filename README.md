@@ -39,8 +39,7 @@ Também desenvolvo projetos web. Minha curiosidade passa por diferentes camadas 
 
 ### ✨ Projeto em destaque
 
-**[Meu portfólio](https://github.com/leonardomborba/portfolio)** — um site bilíngue onde reúno projetos, habilidades e um pouco do meu percurso em tecnologia.  
-[Acessar o site](https://leonardomborba.com.br/)
+**[Meu portfólio](https://leonardomborba.com.br/)** — um site bilíngue onde reúno projetos, habilidades e um pouco do meu percurso em tecnologia.  
 
 ### 📊 Um pouco da atividade por aqui
 
